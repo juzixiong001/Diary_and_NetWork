@@ -1,0 +1,23 @@
+# Java编译文件
+*.class
+
+# IDE文件
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# 编译输出目录
+out/
+target/
+build/
+bin/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+*~
